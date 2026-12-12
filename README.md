@@ -1,73 +1,36 @@
-# 👨🏻‍💻 pedro henrique
+# Pedro Andrade
 
-**`estudante de ciência da computação (ufcg)`**
+Estudante de Ciência da Computação na UFCG.
 
-### 👤 quem sou eu? 
+### 👤 Sobre mim
 
-me chamo pedro henrique, tenho 19 anos e sou natural da paraíba. sou técnico em informática pelo ifpb e atualmente estou no 4º período de ciência da computação na ufcg. 
+Sou natural da Paraíba e moro em Campina Grande. Sou técnico em Informática pelo IFPB (Catolé do Rocha, 2025) e curso Ciência da Computação na UFCG desde junho de 2025, com formatura prevista para 2029.1. Tenho interesse em ciência de dados, engenharia de software e inteligência artificial, e minha experiência até aqui é principalmente com front-end em React.
 
-### 🤖 linguagens e tecnologias
+### 🛠️ Tecnologias
 
-<img 
-    align="left" 
-    alt="Python" 
-    title="Python"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Java" 
-    title="Java"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
+**Linguagens**
 
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg"
-/>
+<img src="https://skillicons.dev/icons?i=py,java,js,html,css,postgres" alt="Linguagens" />
 
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
-/>
+**Tecnologias**
 
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
-/>
+<img src="https://skillicons.dev/icons?i=react,django,figma,bash,linux,docker,git,github" alt="Tecnologias" />
 
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
-/>
+### 📊 Atividade no GitHub
 
-<br/>
-<br/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=phdeandrade&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=1E7FE0&icon_color=1E7FE0&text_color=6E7681" alt="Estatísticas do GitHub" />
+<img height="170" src="https://streak-stats.demolab.com?user=phdeandrade&hide_border=true&background=00000000&ring=1E7FE0&fire=1E7FE0&currStreakLabel=1E7FE0&sideLabels=6E7681&currStreakNum=6E7681&sideNums=6E7681&dates=6E7681" alt="Sequência de contribuições" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=phdeandrade&hide_border=true&bg_color=00000000&color=6E7681&line=1E7FE0&point=1E7FE0&area=true&area_color=1E7FE0" alt="Gráfico de contribuições" />
+
+### 📫 Contato
+
+<a href="mailto:pedro.henrique.de.andrade@ccc.ufcg.edu.br">
+  <img src="https://img.shields.io/badge/E--mail%20acad%C3%AAmico-1E7FE0?style=for-the-badge" alt="E-mail acadêmico" />
+</a>
+<a href="mailto:phenrique.and13@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+</a>
+<a href="https://instagram.com/phdeandrade_">
+  <img src="https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+</a>
